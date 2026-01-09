@@ -8,7 +8,7 @@
 
 ```bash
 # 1. 克隆项目
-git clone <你的仓库地址>
+git clone https://github.com/Robin-XinlinPeng/amazons.git
 cd amazons
 
 # 2. 下载并安装依赖
